@@ -1,0 +1,12 @@
+# scikit-learn is pinned: the .pkl model files were created with this exact version.
+# If you use another version, re-run the training notebooks (see README) to regenerate the models.
+scikit-learn==1.9.1
+numpy>=2.0
+scipy>=1.13
+pandas>=2.2
+matplotlib>=3.8
+streamlit>=1.35
+pytest>=8.0
+nbformat>=5.9
+nbconvert>=7.16
+ipykernel>=6.29

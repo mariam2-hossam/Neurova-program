@@ -1,0 +1,8 @@
+﻿step,raw_rows,unique_groups
+Raw rows in MovieReviewTrainingDatabase.csv,25000.0,
+Excluded: empty after cleaning,0.0,
+Unique normalized reviews,25000.0,24901.0
+Duplicate copies collapsed,-99.0,
+Excluded: unresolved conflicting-label groups,,0.0
+Groups with conflicting labels (any decision),,0.0
+Final unique English sentiment samples,,24901.0

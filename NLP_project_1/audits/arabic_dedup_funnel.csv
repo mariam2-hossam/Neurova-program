@@ -1,0 +1,11 @@
+﻿step,raw_rows,unique_groups
+Raw rows in Final_Data.csv,40046.0,
+Excluded: missing text,-1.0,
+Excluded: empty after cleaning (emoji/punctuation only),-806.0,
+Excluded: digits/symbols only,-108.0,
+Excluded: Latin-only (no Arabic letters),-1118.0,
+Eligible Arabic-script rows (Arabic-only + mixed Arabic/English),38013.0,35073.0
+Duplicate copies collapsed to one sample per normalized text,-2940.0,
+Excluded: unresolved conflicting-label groups (rows),-414.0,-147.0
+Final unique Arabic sentiment samples,,34926.0
+  of which mixed Arabic/English,,515.0
